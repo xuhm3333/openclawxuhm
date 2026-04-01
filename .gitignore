@@ -1,0 +1,9 @@
+agents/*/sessions/
+exec-approvals.sock
+*.sock
+secrets.json
+credentials/
+extensions/*/node_modules/
+extensions/*/package-lock.json
+sandboxes/
+mpm/plugins/
